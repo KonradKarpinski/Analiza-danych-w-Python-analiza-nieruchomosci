@@ -1,0 +1,1 @@
+# Analiza-danych-w-Python---analiza-nieruchomo-ci
